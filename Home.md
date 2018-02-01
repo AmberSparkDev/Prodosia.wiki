@@ -7,6 +7,7 @@ To get help using the bot: [[Instructions]]
 
 Dependencies:  
 <https://github.com/kskelm/baringo>  
+<https://github.com/DV8FromTheWorld/JDA>
 
 
 [Feature list](Features)  
