@@ -2,7 +2,7 @@
 
 A tagging bot made for imgur.com
 
-To get started setting up the bot: [[Setup]]  
+Setting up the bot: [[Getting Started]]  
 How to use the bot: [[Instructions]]  
 Imgur Syntax: [[Imgur Syntax]]  
 Discord Syntax: [[Discord Syntax]]  
