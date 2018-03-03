@@ -9,7 +9,8 @@ Discord Syntax: [[Discord Syntax]]
 
 Dependencies:  
 <https://github.com/kskelm/baringo>  
-<https://github.com/DV8FromTheWorld/JDA>
+<https://github.com/DV8FromTheWorld/JDA>  
+<https://github.com/Microsoft/oauth2-useragent>  
 
 
 [Feature list](Features)  
