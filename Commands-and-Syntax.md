@@ -27,8 +27,14 @@ For example:
   YES: `prepended_comment @Tagaroo command arguments`  
   NO:  `prepended_comment @Tagaroocommand arguments`  
 * For `!` (without a space at the end) the command does not need to be separate  
-  YES: `prepended_comment ! command arguments`
-  YES: `prepended_comment !command arguments`
+  YES: `prepended_comment ! command arguments`  
+  YES: `prepended_comment !command arguments`  
+
+## Arguments
+
+Anything after the command will be arguments for said command. If you are unsure how to use a command, please use the command:  
+`[prefix] help [command]`
+Where `[prefix]` is the user-set prefix and `[command]` is the command that you wish to know how to use.
 
 
 
