@@ -30,16 +30,16 @@ We use:
 `weather`: filter  
 
 * `@Prefix tag AA00AA abc`  
-(YES) Tags the taglist `abc` to post `AA00AA`.
+(YES) Tags the taglist `abc` to post `AA00AA`.  
 
 * `@Prefix tag abc`  
 (YES/NO) Only works if posted as imgur reply. Otherwise it will likely give an error or attempt to tag an erroneous post. 
 
-* `@Prefix tag AA00AA abc "This will be the parent comment"`
-(YES) Notice the quotes around the parent comment text. 
+* `@Prefix tag AA00AA abc "This will be the parent comment"`  
+(YES) Notice the quotes around the parent comment text.  
 
-* `@Prefix tag AA00AA q abc`
-(YES) Will only tag users to the `abc` list that have opted to receive questionable content. 
+* `@Prefix tag AA00AA q abc`  
+(YES) Will only tag users to the `abc` list that have opted to receive questionable content.  
 
-* `@Prefix tag AA00AA abc q weather`
-(YES) Will filter out users that have opted not to receive information about `weather`.
+* `@Prefix tag AA00AA abc q weather`  
+(YES) Will filter out users that have opted not to receive information about `weather`.  
