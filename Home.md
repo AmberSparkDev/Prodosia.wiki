@@ -4,8 +4,7 @@ A tagging bot made for imgur.com
 
 Setting up the bot: [[Getting Started]]  
 How to use the bot: [[Instructions]]  
-Imgur Syntax: [[Imgur Syntax]]  
-Discord Syntax: [[Discord Syntax]]  
+Commands and Syntax: [[Commands and Syntax]]  
 
 Dependencies:  
 <https://github.com/kskelm/baringo>  
