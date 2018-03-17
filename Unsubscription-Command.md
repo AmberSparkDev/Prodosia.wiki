@@ -14,5 +14,14 @@ If taglists are supplied with the command, the user will only be unsubscribed fr
 ## Syntax example  
 We use:  
 `@Prefix`: is assumed to be the command prefix  
-`user`: the account-name of the user in the system. 
-`abc`, `def`: taglists
+`user`: the account-name of the user in the system.  
+`abc`: taglist   
+
+* `@Prefix unsub user`  
+(YES) Unsubscribes `user` from all taglists. 
+
+* `@Prefix unsub user abc`  
+(YES) Unsubscribes `user` from the `abc` taglist.
+
+* `Prefix unsub abc user`  
+(NO) The `user` name should always be first.  
