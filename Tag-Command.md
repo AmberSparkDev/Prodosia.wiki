@@ -19,7 +19,7 @@ If this option is not chosen, the bot will default to a generic root comment and
   * `q` (questionable)
   * `e` (explicit)  
   If several ratings are supplied, the last one will be used.  
-  If no ratings are supplied any taglist that relies on a rating will be ignored. 
+  If no rating is supplied any taglist that relies on a rating will be ignored. 
 * Filters (optional)
   It is possible to supply custom filters that can filter out certain users that have opted not to receive specific content. Anything **after** the command-prefix that is not considered either a taglist, a rating or a parent comment will be considered a filter entry.
 
