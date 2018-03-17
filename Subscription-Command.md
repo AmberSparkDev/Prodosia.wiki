@@ -16,7 +16,7 @@ There should be one or more taglist-subscriptions supplied for the user. For eac
     * `s`: safe   
     * `q`: questionable  
     * `e`: explicit  
-  The user should be subscribed to **all** ratings that it wants to receive. If no ratings were supplied and the taglist does use ratings, the subscription will default to `s q e` (all 3 ratings). 
+The user should be subscribed to **all** ratings that it wants to receive. If no ratings were supplied and the taglist does use ratings, the subscription will default to `s q e` (all 3 ratings). 
   * Filters (Optional)  
   Any filters (that do not overlap with a taglist or a rating) can be used. Keep in mind that filters are only applied to each individual taglist subscription. Separate multiple filters with a space in between. 
 
