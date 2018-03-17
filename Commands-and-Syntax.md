@@ -21,8 +21,10 @@ By default the following commands are available:
 * [[getlist|Getlist Command]]
 * [[getuser|Getuser Command]]
 * [[sub|Subscription Command]]
-* [[tag|Tag Command]]
-* [[unsub|Unsubscription Command]]
+* [[suball|Suball Command]]  
+* [[tag|Tag Command]]  
+* [[unsub|Unsubscription Command]]  
+* [[unsuball|Unsuball Command]]   
 
 The command needs to be separate from its arguments. In some cases it needs to be separate from the command prefix as well.  
 For example:  
