@@ -23,8 +23,24 @@ There should be one or more taglist-subscriptions supplied for the user. For eac
 
 ## Syntax example  
 
-We use:
+We use:  
+`@Prefix`: is assumed to be the command prefix
 `new_user`: the account-name of the new user.  
 `abc`, `def`: taglists  
 `cold`, `hot`: filter  
 
+* `@Prefix sub new_user abc`  
+(YES) Subscribes user `new_user` to the taglist `abc`. If `abc` uses ratings, this subscription will default to using `s q e` (all 3 ratings).
+
+* `@Prefix sub abc`  
+(NO) Does not indicate the user that should be subscribed. 
+
+* `@Prefix sub new_user ignored_arguments abc`  
+(YES) Subscribes the user, but completely ignores `ignored_arguments` until it finds a taglist.
+
+* `@Prefix sub new_user abc s q`  
+(YES) Subscribes the user to the `abc` taglist while filtering explicit content. 
+
+* `@Prefix sub new_user abc s hot`  
+  `@Prefix sub new_user abc hot s`  
+(YES) Subscribes the user to the `abc` taglist with a `safe` rating and using the filter `hot`
