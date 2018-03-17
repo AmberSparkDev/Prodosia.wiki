@@ -7,10 +7,10 @@ The default prefix for imgur is `@Tagaroo `
 The default prefix for discord will be the username of the bot. 
 
 The prefix must be separate from a sentence:  
-YES: `prepended_comment @Tagaroo arguments`  
+* YES: `prepended_comment @Tagaroo arguments`  
   (`prepended_comment` is ignored)  
-YES: `@Tagaroo arguments`  
-NO:  `prepended_comment@Tagaroo arguments`  
+* YES: `@Tagaroo arguments`  
+* NO:  `prepended_comment@Tagaroo arguments`  
 
 
 
