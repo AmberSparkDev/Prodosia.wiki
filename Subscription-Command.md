@@ -24,7 +24,7 @@ There should be one or more taglist-subscriptions supplied for the user. For eac
 ## Syntax example  
 
 We use:  
-`@Prefix`: is assumed to be the command prefix
+`@Prefix`: is assumed to be the command prefix  
 `new_user`: the account-name of the new user.  
 `abc`, `def`: taglists  
 `cold`, `hot`: filter  
