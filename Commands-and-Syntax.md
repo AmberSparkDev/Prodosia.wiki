@@ -8,7 +8,7 @@ The default prefix for discord will be the username of the bot.
 
 The prefix must be separate from a sentence:  
 YES: `prepended_comment @Tagaroo arguments`  
-YES: `@Tagaroo arguments`
+YES: `@Tagaroo arguments`  
 NO:  `prepended_comment@Tagaroo arguments`  
 
 ## Command
