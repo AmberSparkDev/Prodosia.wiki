@@ -2,8 +2,8 @@
 
 A tagging bot made for imgur.com
 
-Setting up the bot: [[Getting Started]]  
-How to use the bot: [[Instructions]]  
+[[Getting Started]]  
+[[Instructions]]  
 Commands and Syntax: [[Commands and Syntax]]  
 
 Dependencies:  
@@ -12,5 +12,5 @@ Dependencies:
 <https://github.com/Microsoft/oauth2-useragent>  
 
 
-[Feature list](Features)  
+[[Features|Feature list]]  
 [[List of requirements]]
