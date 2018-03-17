@@ -2,7 +2,7 @@ The `getuser` command allows for a user to retrieve information regarding the su
 
 ## Arguments  
 
-* User name(s)
+* User name(s)  
 The only argument that is required for this command is the username of the user that is requested. It is possible to provide multiple usernames. 
 
 
