@@ -44,3 +44,8 @@ We use:
 * `@Prefix sub new_user abc s hot`  
   `@Prefix sub new_user abc hot s`  
 (YES) Subscribes the user to the `abc` taglist with a `safe` rating and using the filter `hot`
+
+* `@Prefix sub new_user abc s hot def e cold`  
+(YES) Subscribed the user to:
+  * The `abc` taglist with rating `s` and filter `hot`
+  * The `def` taglist with rating `e` and filter `cold`
