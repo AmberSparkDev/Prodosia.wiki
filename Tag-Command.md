@@ -43,3 +43,6 @@ We use:
 
 * `@Prefix tag AA00AA abc q weather`  
 (YES) Will filter out users that have opted not to receive information about `weather`.  
+
+* `@Prefix tag "This will be the parent comment" AA00AA abc q weather`  
+(NO) The imgur post id (`AA00AA`) must be the first entry
