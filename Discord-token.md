@@ -15,7 +15,7 @@ At the top of the bot overview page, under the tab `App Details`, the Client ID 
 Discord permissions can be calculated at:  
 https://discordapi.com/permissions.html  
 The recommended permission scope is `84992` which allows for:  
-* Reading messages send in discord (necessary for responding to [[Tracker]] commands) 
+* Reading messages sent in discord (necessary for responding to [[Tracker]] commands) 
 * Embedding links (optional for archives) 
 * Reading message history (duplication prevention for archives) 
 * Sending messages (responding to [[Trackers|Tracker]] and posting archives) 
