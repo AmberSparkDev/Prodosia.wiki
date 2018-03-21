@@ -2,11 +2,12 @@
 
 A tagging bot made for imgur.com
 
+## Content
 [[Getting Started]]  
 [[Instructions]]  
 [[Commands and Syntax]]  
 
-Dependencies:  
+## Dependencies
 * <https://github.com/kskelm/baringo>  
 Imgur API wrapper
 * <https://github.com/DV8FromTheWorld/JDA>  
