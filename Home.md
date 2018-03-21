@@ -10,5 +10,3 @@ Dependencies:
 <https://github.com/kskelm/baringo>  
 <https://github.com/DV8FromTheWorld/JDA>  
 <https://github.com/Microsoft/oauth2-useragent>  
-
-[[List of requirements]]
