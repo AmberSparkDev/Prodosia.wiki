@@ -11,6 +11,4 @@ Dependencies:
 <https://github.com/DV8FromTheWorld/JDA>  
 <https://github.com/Microsoft/oauth2-useragent>  
 
-
-[[Features|Feature list]]  
 [[List of requirements]]
