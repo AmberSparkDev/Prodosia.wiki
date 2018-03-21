@@ -10,6 +10,8 @@ If the application contains several Trackers that are active at varying times, P
 ## Running Prodosía with several people
 It is possible to share the load of running the bot with other people (for example when someone goes on vacation). In order to do this, the only file that needs to be shared amongst each other is the `database.db` file. It is highly recommended to make a backup of it before transfer to prevent data loss.  
 
+Support progress and label your database backups according to [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601).  
+
 It is important only to share the `keys.txt` file with people that are trusted, since it contains the Imgur API credentials and Discord bot token. In case of abuse, do the following:  
 * <https://imgur.com/account/settings/apps>  
 Either `generate new secret` or `delete` and create new Imgur API credentials. 
