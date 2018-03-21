@@ -6,7 +6,8 @@ A tagging bot made for imgur.com
 [[Getting Started]]  
 [[Instructions]]  
 [[Commands and Syntax]]  
-[[Features]]
+[[Features]]  
+[[For developers]]  
 
 ## Dependencies
 * <https://github.com/kskelm/baringo>  
