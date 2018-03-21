@@ -4,7 +4,7 @@ This page goes into some of the features and workings of Prodosía.
 Prodosía was created with people that can't run the bot 24/7 in mind. It is entirely possible to start the application whenever it is required (when subscribing people / tagging a post) and then closing it down again when it is done. There are however distinct advantages about running it full-time. 
 * Better usage of the API limit.  
 This pertains to things like deleting comments and [sanitizing users](https://github.com/bboellaard/Prodosia/wiki/User#user-sanitation). 
-* Ability to run the application for several people  
+* Ability to run the application for several people.  
 If the application contains several Trackers that are active at varying times, Prodosía will not respond to them when the application is shut down. Running it full-time means it can be used by anyone at any time reliably. Even so, if the application is shut down it will resume work again once booted, Scanning belated comments by the Taggers and eventually catching up on work. 
 
 ## Running Prodosía with several people
