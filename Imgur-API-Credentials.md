@@ -20,4 +20,7 @@ After submitting, the webpage will redirect to a page with the
 * `Client ID`  
 * `Client secret`  
 
+Note:  
+Keep the Client ID and Client secret safe. If sharing the bot with other people, remove the `keys.txt` file from the folder before sending it over.  
+
 Both of these, along with an optional callback (if it was chosen) must be inserted in the Prodosía application. 
