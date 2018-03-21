@@ -1,3 +1,5 @@
+This page server as a guide for a new user to start using the Prodosía application. It will go over the required steps to make the application functional. 
+
 ## How to download  
 
 
