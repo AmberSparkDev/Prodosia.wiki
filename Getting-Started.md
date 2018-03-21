@@ -15,3 +15,6 @@ After the application is opened and the Imgur API credentials have been set up, 
 Another file in the application folder, `cookie.txt` pertains to a cookie that is stored after a user has logged in. While a cookie is still active and functional, the application can be restarted without having to login again.  
 Troubleshooting: Sometimes after an imgur update the old cookie credentials won't be valid anymore. If experiencing issues with the bot not functioning, first attempt to remove the cookie, restart the application and then log in again. This should solve most problems.   
 
+## Setting up the command prefix  
+
+
