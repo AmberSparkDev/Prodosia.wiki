@@ -1,6 +1,6 @@
 This is a guide to create a new Discord bot, set it up and use its token in the application.  
 
-https://discordapp.com/developers/applications/me  
+<https://discordapp.com/developers/applications/me>  
 
 ## Creating the discord bot  
 After going to the specified [url](https://discordapp.com/developers/applications/me) at the top, login to Discord and choose to create a "New App".  
