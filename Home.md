@@ -1,6 +1,6 @@
 # Prodosía
 
-A tagging bot made for imgur.com
+A tagging bot made for http://imgur.com
 
 ## Content
 [[Getting Started]]  
