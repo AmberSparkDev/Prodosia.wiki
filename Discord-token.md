@@ -22,6 +22,5 @@ The recommended permission scope is `84992` which allows for:
 
 The discord bot will only function for the channels that it has access to.  
 
-
-
-
+Open this url in a web browser that has a discord account logged in with admin access to the server the bot should be added to. The bot will prompt which server to add the bot to.  
+In the bot information page, if the `Public Bot` option is checked, accounts other than the account that created the bot app will be able to add the discord bot to their server. 
