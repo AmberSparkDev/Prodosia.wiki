@@ -14,6 +14,10 @@ Support progress and label your database backups according to [ISO 8601](https:/
 
 It is important to only share the `keys.txt` file with people that are trusted, since it contains the Imgur API credentials and Discord bot token. In case of abuse, do the following:  
 * <https://imgur.com/account/settings/apps>  
-Either `generate new secret` or `delete` and create new Imgur API credentials. 
+Either `generate new secret` to retain the client ID  
+or  
+`delete` and create new Imgur API credentials.  
 * <https://discordapp.com/developers/applications/me>  
-Go to the specific Discord bot, then to the `Bot` tab. Next to `Token` one can `click to reveal` the token. Do so, and then select `Generate a new token?` to invalidate the old token and generate a new one. 
+Go to the specific Discord bot, then to the `Bot` tab. Next to `Token` one can `click to reveal` the token. Do so, and then select `Generate a new token?` to invalidate the old token and generate a new one.  
+
+In both cases the credentials will need to be updated in the application. 
