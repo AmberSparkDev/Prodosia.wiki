@@ -7,6 +7,9 @@ A tagging bot made for imgur.com
 [[Commands and Syntax]]  
 
 Dependencies:  
-<https://github.com/kskelm/baringo>  
-<https://github.com/DV8FromTheWorld/JDA>  
-<https://github.com/Microsoft/oauth2-useragent>  
+* <https://github.com/kskelm/baringo>  
+Imgur API wrapper
+* <https://github.com/DV8FromTheWorld/JDA>  
+Discord API wrapper
+* <https://github.com/Microsoft/oauth2-useragent>  
+OAuth2.0 client
