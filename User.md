@@ -10,5 +10,5 @@ See also:
 
 
 ## User Sanitation
-// Not Yet Implemented
+// Not Yet Implemented  
 Will keep track of a username, changing it in the database when a user changes their name on Imgur. 
