@@ -3,6 +3,7 @@
 A tagging bot made for https://imgur.com
 
 ## Content
+[[What is Prodosía?|About Prodosía]]
 [[Getting Started]]  
 [[Instructions]]  
 [[Commands and Syntax]]  
