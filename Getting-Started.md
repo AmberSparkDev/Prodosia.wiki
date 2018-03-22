@@ -7,7 +7,7 @@ This page serves as a guide for a new user to start using the Prodosía applicat
 ## Setting up the Imgur API credentials  
 Main article: [[Imgur API Credentials]]   
 
-It is obligated for the bot to function to set up the Imgur API credentials. Without this, the bot will not be able to function.  
+When the bot is first opened, assuming no outside `keys.txt` has been provided, it will immediately direct to the API keys. Without proper Imgur API credentials the bot will not be able to function.  
 The keys for both the Imgur Api credentials and the Discord token are stored in a file named `keys.txt` which can be found in the same folder as the application executable. Should it be necessary to look them up or replace them, it can be done outside of the application as well by opening it with a text editor. For these changes to apply, the application needs to be restarted. If this file is deleted, the Api credentials will have to be given again.  
 
 ## Setting up the Discord token  
