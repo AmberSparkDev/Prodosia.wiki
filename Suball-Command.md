@@ -22,5 +22,19 @@ It is possible through arguments to limit the subscription of users to a specifi
 - Pattern (Optional)  
   It is possible to request that the Imgur users that respond adhere to a specific syntax. This pattern must be between `""` quotation marks.   
   Several examples:
-   - a
-   - b
+   - `"\."`  
+     Subscribe a user if their comment contains a dot `.`
+   - `"\A\.\z"`  
+     Subscribe a user if their comment contains **only** a dot
+   - `"\<?[Ss]ubscribe\>?"`  
+     Subscribe a user if their comment contains `<Subscribe>` or `Subscribe` (with / without capital `S`)
+
+## Syntax example
+We use:  
+`@Prefix`: is assumed to be the command prefix  
+`"\."`: is our pattern
+
+- `@Prefix suball`  
+  Subscribe all users that replied to the same comment as we replied to. They will be subscribed to the taglist(s) that were tagged before on the same post by the same [[Tracker]]. 
+- `@Prefix suball "\."`  
+  Subscribe all users that replied to the same comment as we replied to if their comment contains a `.`. 
