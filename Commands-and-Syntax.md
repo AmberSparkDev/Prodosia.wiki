@@ -1,6 +1,7 @@
 Prodosía can recognize commands issued to it through imgur comments and discord messages. In both cases there needs to be a corresponding [[Tracker]] or the command is ignored. 
 
 ## Prefix
+(see also: [Setting up the prefix](https://github.com/RoseLaLuna/Prodosia/wiki/Getting-Started#setting-up-the-command-prefix))
 
 Each command starts with a prefix. This prefix can be set up by the user itself. Everything before the prefix is completely ignored.  
 The default prefix for imgur is `@Tagaroo `  
