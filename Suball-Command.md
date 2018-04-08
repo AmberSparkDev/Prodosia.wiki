@@ -14,3 +14,13 @@ The command will only look for comments underneath the same parent comment it wa
    - comment 2 
      - sub-comment 2 (ignored)
 
+The `suball` command will subscribe all Imgur users that replied **to the parent comment**. These users are automatically subscribed to the [[Taglist]] that was tagged beforehand by the same [[Tracker]]. By default all ratings and no filters are applied for these subscriptions.  
+
+It is possible through arguments to limit the subscription of users to a specific syntax. This requires anyone that comments to the parent comment to adhere to a specified syntax.  
+
+## Arguments
+- Pattern (Optional)  
+  It is possible to request that the Imgur users that respond adhere to a specific syntax. This pattern must be between `""` quotation marks.   
+  Several examples:
+   - a
+   - b
