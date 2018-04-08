@@ -1,4 +1,4 @@
-The `getuser` command allows for a user to retrieve information regarding the subscription status of a user. This command has no limitations in permission and can be called by anyone. 
+The `getuser` command allows for a user to retrieve information regarding the subscription status of a user. 
 
 ## Arguments  
 
