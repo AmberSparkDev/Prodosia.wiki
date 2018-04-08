@@ -22,7 +22,7 @@ The `(un)suball` command will (un)subscribe all Imgur users that replied **to th
 It is possible through arguments to limit the (un)subscription of users to a specific syntax. This requires anyone that comments to the parent comment to adhere to a specified syntax.  
 
 ## Arguments
-- Pattern (Optional)  
+- **Pattern** (Optional)  
   It is possible to request that the Imgur users that respond adhere to a specific syntax. This pattern must be between `""` quotation marks.   
   Several examples:
    - `"\."`  
