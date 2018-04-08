@@ -5,9 +5,9 @@ When changing the subscription data for a user, it is not necessary to unsubscri
 
 ## Arguments  
 
-* User name  
+* **User name**  
 The very first argument to a subscription request should always be the full (case-insensitive) username. 
-* Taglist subscription (At least one)  
+* **Taglist subscription** (At least one)  
 There should be one or more taglist-subscriptions supplied for the user. For each taglist, if the user was already subscribed it will override said subscription. All subscriptions follow the following format:  
   * Taglist abbreviation  
   Any subscription should always start with the taglist that the user will be subscribed to. Any arguments **before** the first taglist abbreviation will be ignored by the system. 
