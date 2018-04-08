@@ -32,4 +32,4 @@ We use:
 - `@Prefix getlist abc s "%i,%n,\n"`  
   Retrieve a `.csv`-styled document containing 2 columns, the first with the imgur id and the second with the imgur name. The list is restricted to users that were part of the `safe` taglist.  
 - `@Prefix getlist abc weather "%c: %n\n"`  
-  Retrieve a line-break separated list where the ordered names are preceded by a number, counting up from 0. 
+  Retrieve a line-break separated list where the ordered names are preceded by a number, counting up from 0. Will **exclude** any users that have the `weather` filter. 
