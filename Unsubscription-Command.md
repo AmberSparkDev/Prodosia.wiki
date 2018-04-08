@@ -6,9 +6,9 @@ If a subscription needs to be changed (e.g. adding a filter for a user) it's rec
 
 ## Arguments
 
-* User name  
+* **User name**  
 The very first argument to an unsubscription request should always be the full (case-insensitive) username. 
-* Taglists (Optional)  
+* **Taglists** (Optional)  
 If taglists are supplied with the command, the user will only be unsubscribed from these specified taglists (assuming the [[Tracker]] has permissions to this list). If no taglists are specified, the user will be unsubscribed from **all** known taglists.  
 
 ## Syntax example  
