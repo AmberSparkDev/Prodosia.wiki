@@ -8,10 +8,10 @@ There are a number of requirements for this command:
 
 The command will only look for comments underneath the same parent comment it was issued under (or only the root comments of a post if it was posted in the root). To illustrate:  
  - Parent comment (ignored)
-   - comment 0
-   - comment 1
-   - @Tagaroo suball
-   - comment 2 
+   - `comment 0`
+   - `comment 1`
+   - `@Tagaroo suball`
+   - `comment 2`
      - sub-comment 2 (ignored)
 
 The `suball` command will subscribe all Imgur users that replied **to the parent comment**. These users are automatically subscribed to the [[Taglist]] that was tagged beforehand by the same [[Tracker]]. By default all ratings and no filters are applied for these subscriptions.  
