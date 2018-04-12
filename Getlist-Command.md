@@ -1,6 +1,6 @@
 The `getlist` command can only be used by services that can transfer files (Discord). It will grant the user a `.txt` document containing the users from the specified lists, with the specified ratings and filters.  
 
-This command can only retrieve taglists that the [[Tracker]] has permissions to. However, the actual .txt file will be publicly visible to anyone that can access the same channel. As such, it is recommended to only execute this command in a DM with the bot account. 
+This command can only retrieve taglists that the [[Tracker]] has permissions to. However, the actual `.txt` file will be publicly visible to anyone that can access the same channel. As such, it is recommended to only execute this command in a DM with the bot account. 
 
 ## Arguments
 
