@@ -25,4 +25,5 @@ Troubleshooting: Sometimes after an imgur update the old cookie credentials won'
 
 ## Setting up the command prefix  
 
+One of the first courses of action can be to set up a custom prefix. 
 
