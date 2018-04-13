@@ -1,4 +1,4 @@
-Prodosía can recognize commands issued to it through imgur comments and discord messages. In both cases there needs to be a corresponding [[Tracker]] or the command is ignored. 
+Prodosía can recognize commands issued to it through Imgur comments and Discord messages. In both cases there needs to be a corresponding [[Tracker]] or the command is ignored. 
 
 ## Prefix
 (see also: [Setting up the prefix](https://github.com/RoseLaLuna/Prodosia/wiki/Getting-Started#setting-up-the-command-prefix))
