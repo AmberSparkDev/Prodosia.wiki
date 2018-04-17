@@ -16,17 +16,18 @@ Note:
 Keep this token safe. If sharing the bot with other people, remove the `keys.txt` file from the folder before sending it over. 
 
 ## Adding the bot to a server  
-https://discordapp.com/oauth2/authorize?client_id=CLIENT_ID_GOES_HERE&scope=bot&permissions=84992
+https://discordapp.com/oauth2/authorize?client_id=CLIENT_ID_GOES_HERE&scope=bot&permissions=101376
 
 At the top of the bot overview page, under the tab `App Details`, the Client ID can be found. For the above url, replace `CLIENT_ID_GOES_HERE` with the specified client id of your bot.  
 
 Discord permissions can be calculated at:  
 https://discordapi.com/permissions.html  
-The recommended permission scope is `84992` which allows for:  
+The recommended permission scope is `101376` which allows for:  
 * Reading messages sent in discord (necessary for responding to [[Tracker]] commands) 
 * Embedding links (optional for archives) 
 * Reading message history (duplication prevention for archives) 
 * Sending messages (responding to [[Trackers|Tracker]] and posting archives) 
+* Sending files through discord
 
 The discord bot will only function for the channels that it has access to.  
 
