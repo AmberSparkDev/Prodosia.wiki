@@ -1,5 +1,8 @@
 < [[Back to "Getting Started"|Getting Started]]  
 ***
+Want a quick guide?  
+[[Discord token Quick Guide]]
+***
 
 This is a guide to create a new Discord bot, setting it up and using its token in the Prodosía application.  
 
