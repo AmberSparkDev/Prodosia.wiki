@@ -1,3 +1,6 @@
+< [[Back to "Instructions"|Instructions]]  
+***
+
 This page explains what a user is and will elaborate on several workings in the application regarding or relating to users. 
 
 ## Adding or Editing a User
