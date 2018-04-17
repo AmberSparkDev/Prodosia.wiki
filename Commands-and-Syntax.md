@@ -19,13 +19,20 @@ The prefix must be separate from a sentence:
 
 After the prefix the actual command that must be executed should be issued. 
 By default the following commands are available:
-* [[getlist|Getlist Command]]
-* [[getuser|Getuser Command]]
-* [[sub|Subscription Command]]
+* [[getlist|Getlist Command]]  
+  Retrieve a `.txt` list for (a) specified taglist(s)
+* [[getuser|Getuser Command]]  
+  Retrieve information regarding a user. 
+* [[sub|Subscription Command]]  
+  Subscribe a user to (a) specified taglist(s)
 * [[suball|(Un)suball Command]]  
+  Subscribe multiple users to (an) aforementioned taglist(s)
 * [[tag|Tag Command]]  
+  Tag a post ; mention users from a taglist on the specified Imgur post. 
 * [[unsub|Unsubscription Command]]  
-* [[unsuball|(Un)suball Command]]   
+  Unsubscribe a user from (a) specified taglist(s)
+* [[unsuball|(Un)suball Command]]  
+  Unsubscribe multiple users from (an) aforementioned taglist(s)
 
 The command needs to be separate from its arguments. In some cases it needs to be separate from the command prefix as well.  
 For example:  
