@@ -4,8 +4,8 @@ Prodosía can recognize commands issued to it through Imgur comments and Discord
 (see also: [Setting up the prefix](https://github.com/RoseLaLuna/Prodosia/wiki/Getting-Started#setting-up-the-command-prefix))
 
 Each command starts with a prefix. This prefix can be set up by the user itself. Everything before the prefix is completely ignored.  
-The default prefix for imgur is `@Tagaroo `  
-The default prefix for discord will be the username of the bot. 
+The default prefix for Imgur is `@Tagaroo `  
+The default prefix for Discord will be the username of the bot. 
 
 The prefix must be separate from a sentence:  
 * YES: `prepended_comment @Tagaroo arguments`  
