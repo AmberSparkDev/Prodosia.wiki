@@ -36,10 +36,10 @@ By default the following commands are available:
 
 The command needs to be separate from its arguments. In some cases it needs to be separate from the command prefix as well.  
 For example:  
-* For `@Tagaroo ` (with a space at the end) the command needs to be separate  
+* For `"@Tagaroo "` (with a space at the end) the command needs to be separate  
   YES: `prepended_comment @Tagaroo command arguments`  
   NO:  `prepended_comment @Tagaroocommand arguments`  
-* For `!` (without a space at the end) the command does not need to be separate  
+* For `"!"` (without a space at the end) the command does not need to be separate  
   YES: `prepended_comment ! command arguments`  
   YES: `prepended_comment !command arguments`  
 
