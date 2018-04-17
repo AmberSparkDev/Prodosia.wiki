@@ -23,6 +23,10 @@ The Email that will remain associated with these credentials.
 * Description  
 The description that will be shown whenever someone logs in through these credentials. 
 
+Recommended setup:  
+![Recommended setup](https://i.imgur.com/SwLY6OH.png)
+
+
 After submitting, the webpage will redirect to a page with the  
 * `Client ID`  
 * `Client secret`  
