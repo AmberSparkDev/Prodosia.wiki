@@ -1,4 +1,4 @@
-<= Back to [[Getting Started]]  
+< [[Back to Getting Started|Getting Started]]  
 ***
 
 
