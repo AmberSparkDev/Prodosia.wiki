@@ -10,3 +10,8 @@ Main article: [[SQLite Database]]
 
 
 ## Commands  
+
+
+## Measures for a consistent save-state
+// explanation on how the bot has been designed to be turned on/off whenever. 
+
