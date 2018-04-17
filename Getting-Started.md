@@ -30,3 +30,13 @@ Troubleshooting: Sometimes after an imgur update the old cookie credentials won'
 
 One of the first courses of action can be to set up a custom prefix. 
 
+
+## What's next?
+
+If you would like to know more about the components in the application and how they function, please refer to  
+[[Instructions]]  
+
+If you already know the components of the system, you will likely want to know more about  
+[[Commands and Syntax]]
+
+
