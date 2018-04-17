@@ -1,3 +1,6 @@
+< [[Back to "Getting Started"|Getting Started]]  
+***
+
 This is a guide to create a new Discord bot, setting it up and using its token in the Prodosía application.  
 
 <https://discordapp.com/developers/applications/me>  
