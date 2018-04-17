@@ -31,7 +31,10 @@ After submitting, the webpage will redirect to a page with the
 * `Client secret`  
 
 Note these down somewhere, you will to put them in the application. 
-![Client Id and Client Secret page](https://i.imgur.com/as6zlJ3.png)
+![Client Id and Client Secret page](https://i.imgur.com/as6zlJ3.png)  
+
+The API keys window:  
+![API keys window](https://i.imgur.com/rD1J9XG.png)
 
 
 Note:  
