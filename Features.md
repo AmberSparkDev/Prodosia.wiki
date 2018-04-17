@@ -9,6 +9,10 @@ If the application contains several Trackers that are active at varying times, P
 
 Posts that are being tagged, comments being deleted, users checked, Tracker comments, all of these will be resumed where you were when the application was shut down. As such, it is safe to close it whenever and open it up again later on. 
 
+For developers:  
+[Measures for Consistent Save State](https://github.com/RoseLaLuna/Prodosia/wiki/For-developers#measures-for-a-consistent-save-state)
+
+
 ## Running Prodosía with several people
 It is possible to share the load of running the bot with other people (for example when someone goes on vacation). In order to do this, the only file that needs to be shared amongst each other is the `database.db` file. It is highly recommended to make a backup of it before transfer to prevent data loss.  
 
