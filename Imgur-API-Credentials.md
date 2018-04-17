@@ -39,6 +39,7 @@ Note these down somewhere, you will to put them in the application.
 Both of these, along with an optional callback (if it was chosen) must be inserted in the Prodosía application. Ensure that they are copied precise and exact. 
 ![API keys window](https://i.imgur.com/rD1J9XG.png)
 
+***
 
 Note:  
 Keep the Client ID and Client secret safe. If sharing the bot with other people, remove the `keys.txt` file from the folder before sending it over.  
