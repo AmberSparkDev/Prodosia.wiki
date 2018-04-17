@@ -1,3 +1,5 @@
+< Back to [[Getting Started]]  
+
 This is a guide to create the Imgur API credentials necessary for Prodosía to function.  
 
 <https://api.imgur.com/oauth2/addclient>
