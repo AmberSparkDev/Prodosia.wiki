@@ -39,4 +39,7 @@ If you would like to know more about the components in the application and how t
 If you already know the components of the system, you will likely want to know more about  
 [[Commands and Syntax]]
 
+If you would like to know more about the features of the application and their intentions, please refer to  
+[[Features]]
+
 
