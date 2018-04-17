@@ -12,7 +12,7 @@ After going to the specified [url](https://api.imgur.com/oauth2/addclient) at th
 * Application name  
 The name that will be shown whenever someone logs in through these credentials. 
 * Authorization type / Authorization callback URL  
-It is not required to use a custom callback URL. If `without` is chosen, the API credentials will default to using `https://imgur.com` as callback. Although not necessary, if a custom callback is used it is recommended to make it a low-impact site (such as `https://google.com`) to minimize web traffic.  
+It is not required (and not recommended) to use a custom callback URL. If `without` is chosen, the API credentials will default to using `https://imgur.com` as callback. Although not necessary, if a custom callback is used it is recommended to make it a low-impact site (such as `https://google.com`) to minimize web traffic.  
 * Application website  
 Entirely optional, no bearing on functionality.  
 * Email  
