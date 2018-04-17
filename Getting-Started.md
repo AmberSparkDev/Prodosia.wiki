@@ -4,7 +4,7 @@ This page serves as a guide for a new user to start using the Prodosía applicat
 
 Look through the releases for this project:  
 <https://github.com/RoseLaLuna/Prodosia/releases>  
-And preferably pick the latest release. From this release, download the `Prodosía.jar` file and put it in a separate folder. This application will create several separate documents that will be placed in the same folder. 
+And preferably pick the latest release. From this release, download the `Prodosía.jar` file and put it in a folder on your computer. This application will create several separate documents that will be placed in the same folder. 
 
 
 ## Setting up the Imgur API credentials  
