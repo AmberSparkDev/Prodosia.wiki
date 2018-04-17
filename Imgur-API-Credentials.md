@@ -29,6 +29,8 @@ Recommended setup:
 After submitting, the webpage will redirect to a page with the  
 * `Client ID`  
 * `Client secret`  
+
+Note these down somewhere, you will to put them in the application. 
 ![Client Id and Client Secret page](https://i.imgur.com/as6zlJ3.png)
 
 
