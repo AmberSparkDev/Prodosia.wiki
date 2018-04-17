@@ -33,14 +33,14 @@ After submitting, the webpage will redirect to a page with the
 Note these down somewhere, you will to put them in the application. 
 ![Client Id and Client Secret page](https://i.imgur.com/as6zlJ3.png)  
 
-The API keys window:  
+Both of these, along with an optional callback (if it was chosen) must be inserted in the Prodosía application. Ensure that they are copied precise and exact. 
 ![API keys window](https://i.imgur.com/rD1J9XG.png)
 
 
 Note:  
 Keep the Client ID and Client secret safe. If sharing the bot with other people, remove the `keys.txt` file from the folder before sending it over.  
 
-Both of these, along with an optional callback (if it was chosen) must be inserted in the Prodosía application. Ensure that they are copied precise and exact.  
+ 
 * If the client-id is erroneous, the first time you will be prompted to authorize it will give the following exception. 
 ![Erroneous Client ID](https://i.imgur.com/pyda3Dq.png)  
 * If the client secret is erroneous, it will only become apparent once the application is actually in use. 
