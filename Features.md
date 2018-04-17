@@ -18,7 +18,9 @@ It is possible to share the load of running the bot with other people (for examp
 
 Support progress and label your database backups according to [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601).  
 
-It is important to only share the `keys.txt` file with people that are trusted, since it contains the Imgur API credentials and Discord bot token. In case of abuse, do the following:  
+It is important to only share the `keys.txt` file with people that are trusted, since it contains the Imgur API credentials and Discord bot token. It is highly recommended to only share the discord token separately (since it pertains to the discord bot account) and let the person that is taking over generate their own Imgur credentials. 
+
+In case of abuse, do the following:  
 * <https://imgur.com/account/settings/apps>  
 Either `generate new secret` to retain the client ID  
 or  
