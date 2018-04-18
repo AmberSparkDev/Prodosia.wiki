@@ -22,8 +22,10 @@ There are several parts to incorporating Discord integration in the Prodosía ap
 3. Choose to "Create App" where the website will transition to an overview of the account.  
 4. For purposes of managing the Prodosía application, a `Bot User` should be used. Go to the `Bot` tab and choose to `Create a Bot User`. This will permanently transition your app into a bot user.  
 ![Create Bot User](https://i.imgur.com/PcvqITM.png)  
-5. Once this choice has been selected, the `Bot` tab will reveal a Username and allow for the user to "click to reveal" the bot token. Click this and store the bot **token** somewhere. Eventually the **token** will have to be added to the Prodosía application.  
-![API credentials](https://i.imgur.com/iPkobRg.png)
+5. Once this choice has been selected, the `Bot` tab will reveal a Username and allow for the user to "click to reveal" the bot token. Click this and store the bot **token** somewhere.  
+![Discord Bot Token](https://i.imgur.com/2gze0g2.png)  
+Eventually the **token** will have to be added to the Prodosía application.  
+![API credentials](https://i.imgur.com/iPkobRg.png)  
 
 Note:  
 Keep this token safe. The token will be stored in the `keys.txt` file in the same folder as the application. 
