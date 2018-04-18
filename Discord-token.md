@@ -25,7 +25,7 @@ There are several parts to incorporating Discord integration in the Prodosía ap
 5. Once this choice has been selected, the `Bot` tab will reveal a Username and allow for the user to "click to reveal" the bot token. Click this and store the bot **token** somewhere.  
 ![Discord Bot Token](https://i.imgur.com/zV0tdxk.png)  
 Eventually the **token** will have to be added to the Prodosía application.  
-![API credentials](https://i.imgur.com/iPkobRg.png)  
+![API credentials](https://i.imgur.com/GJwJTUP.png)  
 
 Note:  
 Keep this token safe. The token will be stored in the `keys.txt` file in the same folder as the application. 
