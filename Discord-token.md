@@ -36,7 +36,8 @@ In order to use this bot account, it will need to be added to a Discord guild.
 
 Using the following url:  
 `https://discordapp.com/oauth2/authorize?client_id=CLIENT_ID_GOES_HERE&scope=bot&permissions=101376`
-Replace `CLIENT_ID_GOES_HERE` with the **Client ID** (not token) of the bot. The Client ID can be found at the very top of the bot overview page, under the tab "App Details". 
+Replace `CLIENT_ID_GOES_HERE` with the **Client ID** (not token) of the bot. The Client ID can be found at the very top of the bot overview page, under the tab "App Details".
+![Web link example](https://i.imgur.com/780M2bq.png)   
 
 Open above modified url in a web browser. The bot should prompt which server to add the bot to.  
 If the bot needs to be added by someone else, enable the `Public Bot` checkbox under the "Bot" tab. 
