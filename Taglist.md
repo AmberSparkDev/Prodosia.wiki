@@ -15,6 +15,10 @@ A simple human-readable description of the taglist.
 
 ![Edit a Taglist](https://i.imgur.com/iy4J9ee.png)  
 
+## Deleting a taglist
+
+User-subscriptions require a taglist to persist. This means that when a taglist is removed, all the subscription-data is removed along with it. Any users that no longer have any subscription-data (i.e. any users that were only subscribed to the taglist that is being deleted) will be permanently removed from the system. If this occurs, the application will warn in advance on how many users will be removed. 
+
 ## Ratings
 
 Ratings are a useful tool to give subscribers more control of taglist content that they will see. 
@@ -25,3 +29,7 @@ If a taglist is selected to use ratings, these ratings will have to be explicitl
 - When setting up an archive.
 
 For example, a tag command without `s` / `q` / `e` will **ignore** any taglists that require ratings. 
+
+### Changing ratings
+
+If a taglist without ratings is changed to one with, it will default to using `s`, `q`, `e` for all subscriptions tied to that taglist. 
