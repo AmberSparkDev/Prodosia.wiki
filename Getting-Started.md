@@ -10,8 +10,9 @@ And preferably pick the latest release. From this release, download the `Prodos√
 ## Setting up the Imgur API credentials  
 Main article: [[Imgur API Credentials]]   
 
-When the bot is first opened, assuming no outside `keys.txt` has been provided, it will immediately direct to the API keys. Without proper Imgur API credentials the bot will not be able to function.  
-The keys for both the Imgur Api credentials and the Discord token are stored in a file named `keys.txt` which can be found in the same folder as the application executable. Should it be necessary to look them up or replace them, it can be done outside of the application as well by opening it with a text editor. For these changes to apply, the application needs to be restarted. If this file is deleted, the Api credentials will have to be given again.  
+In order for the application to function, it is *required* to setup Imgur credentials. The above main article explains in detail how these credentials can be obtained and inserted into the application. When the bot is first opened it will direct to the API keys.  
+
+The keys for both the Imgur Api credentials and the Discord token are stored in a file named `keys.txt` which can be found in the same folder as the application executable. Should it be necessary to look them up or replace them, it can be done outside of the application as well by opening it with a text editor. For these changes to apply, the application needs to be restarted. If this file is deleted, the Api credentials will have to be given again. Be mindful of spreading the `keys.txt` file, regard it as if it were your password.   
 
 ## Setting up the Discord token  
 Main article: [[Discord token]]   
