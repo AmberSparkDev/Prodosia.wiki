@@ -12,7 +12,9 @@ Main article: [[Imgur API Credentials]]
 
 In order for the application to function, it is *required* to setup Imgur credentials. The above main article explains in detail how these credentials can be obtained and inserted into the application. When the bot is first opened it will direct to the API keys.  
 
-The keys for both the Imgur Api credentials and the Discord token are stored in a file named `keys.txt` which can be found in the same folder as the application executable. Should it be necessary to look them up or replace them, it can be done outside of the application as well by opening it with a text editor. For these changes to apply, the application needs to be restarted. For any change to the Imgur credentials it is also necessary to delete the `cookie.txt` file. If `keys.txt` is deleted, the Api credentials will have to be given again. Be mindful of spreading the `keys.txt` file, regard it as if it were your password.   
+The keys for both the Imgur Api credentials and the Discord token are stored in a file named `keys.txt` which can be found in the same folder as the application executable. Should it be necessary to look them up or replace them, it can be done outside of the application as well by opening it with a text editor. For these changes to apply, the application needs to be restarted. For any change to the Imgur credentials it is also necessary to delete the `cookie.txt` file. If `keys.txt` is deleted, the Api credentials will have to be given again. 
+
+Be mindful of spreading the `keys.txt` file, regard it as if it were your password.   
 
 ## Setting up the Discord token  
 Main article: [[Discord token]]   
