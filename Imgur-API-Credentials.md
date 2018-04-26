@@ -50,4 +50,4 @@ Keep the Client ID and Client secret safe. If sharing the bot with other people,
 * If the client-id is erroneous, the first time you will be prompted to authorize it will give the following exception. 
 ![Erroneous Client ID](https://i.imgur.com/pyda3Dq.png)  
 * If the client secret is erroneous, it won't be possible to get past the login screen. Check your credentials if this happens.  
-* If the callback is erroneous, the `oauth2-useragent` library won't be able to recognize when the authorization process has completed. It will leave the authorization window open, only to fail authorization once it has to be manually closed. 
+* If the callback is erroneous, the application won't be able to recognize when the authorization process has completed. It will leave the authorization window open, only to fail authorization once it has to be manually closed. 
