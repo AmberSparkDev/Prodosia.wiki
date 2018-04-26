@@ -5,6 +5,8 @@ This page explains what a user is and will elaborate on several workings in the 
 
 ## Adding or Editing a User
 
+![Edit a User](https://i.imgur.com/3GPyGVp.png)  
+
 See also:
 * [Subscription Command](https://github.com/bboellaard/Prodosia/wiki/Subscription-Command)
 * [Unsubscription Command](https://github.com/bboellaard/Prodosia/wiki/Unsubscription-Command)
