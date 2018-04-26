@@ -5,7 +5,7 @@ This page explains what a user is and will elaborate on several workings in the 
 
 ## Edit User
 
-It is possible to edit users through commands. See:
+It is also possible to edit users through commands. See:
 * [Subscription Command](https://github.com/bboellaard/Prodosia/wiki/Subscription-Command)
 * [Unsubscription Command](https://github.com/bboellaard/Prodosia/wiki/Unsubscription-Command)
 
