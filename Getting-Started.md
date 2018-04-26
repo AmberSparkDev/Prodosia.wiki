@@ -17,7 +17,7 @@ The keys for both the Imgur Api credentials and the Discord token are stored in 
 ## Setting up the Discord token  
 Main article: [[Discord token]]   
 
-It is highly recommended to setup a discord bot account for the Prodosía application:  
+It is optional, though highly recommended, to setup a discord bot account for the Prodosía application:  
 * Keep subscriptions and unsubscriptions in a central place. 
 * Maintain automated archives for specified taglists. 
 * Significantly faster response times than through imgur comments. 
