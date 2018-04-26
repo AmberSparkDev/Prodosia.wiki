@@ -31,7 +31,14 @@ Troubleshooting: Sometimes after an imgur update the old cookie credentials won'
 
 ## Setting up the command prefix  
 
-One of the first courses of action can be to set up a custom prefix. 
+The command prefix is a small piece of text that indicates a command that will follow. It is possible to set up a custom prefix. 
+
+In the application, go to 
+> Status -> Prefix
+
+By default, the prefix for Imgur is `@Tagaroo` and the prefix for Discord is the name of the Discord bot (visible as its ID). It is possible to set any number of prefixes for either service. Keep in mind that if no prefixes are selected for Imgur, it will *not* be possible to issue commands on Imgur. 
+
+It is not required for the prefix to be a mention, any text will do. Keep in mind that if the prefix is too short or ambiguous (like `the` for example) it might trigger on comments that do not contain commands. 
 
 
 ## What's next?
