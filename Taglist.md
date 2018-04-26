@@ -1,4 +1,4 @@
 < [[Back to "Instructions"|Instructions]]  
 ***
 
-// ratings
+![Edit a Taglist](https://i.imgur.com/iy4J9ee.png)  
