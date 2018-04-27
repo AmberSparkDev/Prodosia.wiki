@@ -9,7 +9,7 @@ This command can only retrieve taglists that the [[Tracker]] has permissions to.
    - Taglist(s)  
      specify one or more taglists. 
    - Ratings (Optional)  
-     By default all ratings are included. If any ratings are supplied, the command will limit itself to these. Multiple ratings are allowed. 
+     If no ratings are supplied, any taglists that require them are ignored.
    - Filters (Optional)  
      By default no filters are applied. Multiple allowed. 
 - **Document syntax** (Optional)  
