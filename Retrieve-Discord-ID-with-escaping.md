@@ -5,7 +5,7 @@ Retrieving a Discord ID this way does not require "Developer Mode". For an alter
 
 ## Retrieving a Discord User
 
-1. Inside any chat window that the other user has also access to, mention them in a message, but do **not** send the message yet.  
+1. Inside any chat window that the other user also has access to, mention them in a message, but do **not** send the message yet.  
 ![Mention Discord User](https://i.imgur.com/HIrpsrK.png)
 2. Next, add a `\` right before the `@` (ensure there are no spaces in between).  
 ![Escaped Discord User Mention](https://i.imgur.com/sGreBmY.png)
