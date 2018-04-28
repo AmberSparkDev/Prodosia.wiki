@@ -9,11 +9,9 @@ Retrieving a Discord ID this way does not require "Developer Mode"
 ![Mention Discord User](https://i.imgur.com/HIrpsrK.png)
 2. Next, add a `\` right before the `@` (ensure there are no spaces in between).  
 ![Escaped Discord User Mention](https://i.imgur.com/sGreBmY.png)
-3. When posting the message, it will have the following form:
-`<@[Discord User ID]>`
-
-![Discord ID example](https://i.imgur.com/Sp6t5Nf.png)
-
+3. When posting the message, it will have the following form:  
+`<@[Discord User ID]>`  
+![Discord ID example](https://i.imgur.com/Sp6t5Nf.png)  
 The `@` will have an exclamation mark `!` next to it if the Discord user is using a nickname. Ignore `<`, `@`, `!` and `>`, and only copy the numbers within. This is the Discord ID of the user. 
 
 
