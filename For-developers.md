@@ -10,7 +10,7 @@ If you notice any kind of issue with the application, please be sure to open a t
 ![SQL Database Scheme](https://i.imgur.com/akMGa7n.png)
 
 # Imgur Comment Execution  
-The Imgur API limits the posting of comments to 6 per minute, at most. Since this limit should be used as efficiently as possible, there is one single class that handles posting comments. There are 3 different kinds of comment-requests.
+The Imgur API limits the posting of comments to 6 per minute at most. Since this limit should be used as efficiently as possible, there is one single class that handles posting comments. There are 3 different kinds of comment-requests.
 - Feedback Request  
 The application depends on knowing that this comment was posted and also requires the id of the comment. These have the highest priority when handling comments to minimize the amount of time the application has to wait. These feedback-requests are **not** stored and will cease to exist should the application close. 
 - Simple Comment Request  
