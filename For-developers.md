@@ -10,7 +10,15 @@ Developer or non-developer, if you notice any kind of issue with the application
 ![SQL Database Scheme](https://i.imgur.com/akMGa7n.png)
 
 # Imgur Comment Execution  
+The Imgur API limits the posting of comments to 6 per minute, at most. Since this limit should be used as efficiently as possible, there is one single class that handles posting comments. There are 3 different kinds of comment-requests.
+- Feedback Request  
+The application depends on knowing that this comment was posted and also requires the id of the comment. These have the highest priority when handling comments to minimize the amount of time the application has to wait. These feedback-requests are **not** stored and will cease to exist should the application close. 
+- Simple Comment Request  
+Just a comment request. Can be any number of comments. Has the second-highest priority. These will be stored in the database and resume to be posted should the application close. 
+- Tag Request  
+This is a collection of comments pertaining to tag commands. There can only be a select number of Tag Requests active at the same time. Any Tag Requests will be stored in the database and only removed once a post has been considered completely tagged. 
 
+![Comment Execution Flow](https://i.imgur.com/AkhCP4M.png)
 
 # Commands  
 
