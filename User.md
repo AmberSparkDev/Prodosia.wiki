@@ -3,24 +3,27 @@
 
 This page explains what a user is and will elaborate on several workings in the application regarding or relating to users. 
 
-## Edit User
+# Edit User
 
 It is also possible to edit users through commands. See:
 * [Subscription Command](https://github.com/bboellaard/Prodosia/wiki/Subscription-Command)
 * [Unsubscription Command](https://github.com/bboellaard/Prodosia/wiki/Unsubscription-Command)
 
 Editing a user requires the following components:
-- Imgur name  
+### Imgur name  
 This is the name of the account that will be subscribed
-- (At least one) subscription  
+
+### (At least one) subscription  
 By selecting a [[Taglist]] from the list underneath "Subscriptions" it is possible to setup ratings (if applicable) and filters for the user. Any filters should be separated by a space. If the taglist requires ratings and no ratings are selected, the user-subscription is ignored.  
 Any taglists that have a valid subscription are prepended with a `+` in the list. 
 
+***
+
 ![Edit a User](https://i.imgur.com/3GPyGVp.png)  
 
+# Notes
 
-
-## Filters
+### Filters
 
 Filters are custom entries that the user wishes **not** to see. 
 
@@ -30,7 +33,7 @@ There are 2 limitations to filters:
 - Cannot be `s`, `q` or `e` (since these are already used for ratings)  
 - Cannot be the same as a [[Taglist]] abbreviation (since it will prioritize taglists over filters)
 
-## User Sanitation
+### User Sanitation
 
 Users on Imgur tend to change their names around, and mentions to their old name will not notify them. Their internal `Imgur ID` does not change along with this. Every hour the application goes through a number of users, updating to their new name if necessary. 
 
