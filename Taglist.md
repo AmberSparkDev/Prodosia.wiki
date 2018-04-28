@@ -3,23 +3,27 @@
 
 Taglists are a central and essential part to the application. It entails a collection of users (who can be individually subscribed to a taglist) that can be tagged to content that pertains to the taglist itself.  
 
-## Edit Taglist
+# Edit Taglist
 
 Setting a taglist up is fairly straightforward and requires 3 components
-- Abbreviation  
+### Abbreviation  
 This should be a concise word that is unique to this taglist. This abbreviation will be used in commands when referring to this taglist. 
-- Has Ratings  
+### Has Ratings  
 This option should be used if the content for this taglist will incorporate ratings (Safe / Questionable / Explicit). 
-- Description  
+### Description  
 A simple human-readable description of the taglist. 
+
+***
 
 ![Edit a Taglist](https://i.imgur.com/iy4J9ee.png)  
 
-## Deleting a taglist
+# Notes
+
+### Deleting a taglist
 
 User-subscriptions require a taglist to persist. This means that when a taglist is removed, all the subscription-data is removed along with it. Any users that no longer have any subscription-data (i.e. any users that were only subscribed to the taglist that is being deleted) will be permanently removed from the system. If this occurs, the application will warn in advance on how many users will be removed. 
 
-## Ratings
+### Ratings
 
 Ratings are a useful tool to give subscribers more control of taglist content that they will see. 
 
