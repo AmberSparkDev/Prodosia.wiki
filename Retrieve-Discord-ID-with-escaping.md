@@ -10,7 +10,7 @@ Retrieving a Discord ID this way does not require "Developer Mode"
 2. Next, add a `\` right before the `@` (ensure there are no spaces in between).  
 ![Escaped Discord User Mention](https://i.imgur.com/sGreBmY.png)
 3. When posting the message, it will have the following form:
-> `<@[Discord User ID]>`
+`<@[Discord User ID]>`
 
 ![Discord ID example](https://i.imgur.com/Sp6t5Nf.png)
 
