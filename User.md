@@ -9,7 +9,6 @@ It is also possible to edit users through commands. See:
 * [Subscription Command](https://github.com/bboellaard/Prodosia/wiki/Subscription-Command)
 * [Unsubscription Command](https://github.com/bboellaard/Prodosia/wiki/Unsubscription-Command)
 
-Editing a user requires the following components:
 ### Imgur name  
 This is the name of the account that will be subscribed
 
