@@ -24,3 +24,7 @@ Any filters that should apply to this archive should be given, separated by spac
 A simple description that should remind you which channel / ratings / filters this archive is for. 
 
 ![Edit Archive example](https://i.imgur.com/i7ROaml.png)
+
+# Notes
+
+Keep in mind that the archive will only work if the Discord Bot account has write-access to the selected channel. If the archive has been successfully stored but the archiving functionality does not seem to work, please check the permissions of the bot in Discord first.
