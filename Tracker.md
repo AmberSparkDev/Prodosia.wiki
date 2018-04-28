@@ -4,7 +4,7 @@
 Trackers are users that have selective permissions within the application to use and edit [[taglists|Taglist]]. A tracker can be someone on Discord or on Imgur, or both. 
 
 
-## Edit Tracker  
+# Edit Tracker  
 
 In order to set up a tracker, an Imgur account or Discord account is required. 
 
@@ -25,7 +25,7 @@ It is possible to restrict the permissions of the Tracker to certain [[taglists|
 
 ![Edit Tracker Window](https://i.imgur.com/lpyH8BO.png)
 
-## Notes
+# Notes
 
 ### Tracker Sanitation
 If a Tracker changes its name on Imgur, the application will automatically update the name the next time it scans over it when trying to retrieve its comments.  
