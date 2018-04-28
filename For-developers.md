@@ -22,6 +22,8 @@ This is a collection of comments pertaining to tag commands. There can only be a
 
 # Commands  
 
+![Command Structure](https://i.imgur.com/riKrq2r.png)
+
 
 # Measures for a consistent save-state
 
