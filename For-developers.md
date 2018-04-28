@@ -22,6 +22,8 @@ This is a collection of comments pertaining to tag commands. There can only be a
 
 # Commands  
 
+![CommandInformation flow](https://i.imgur.com/XmsD1az.png)
+
 ![Command Structure](https://i.imgur.com/riKrq2r.png)
 
 
