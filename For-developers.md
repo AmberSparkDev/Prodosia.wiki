@@ -22,7 +22,14 @@ This is a collection of comments pertaining to tag commands. There can only be a
 
 # Commands  
 
+Commands have been implemented in a way to allow for comparatively easy expansion into other services (should Imgur and Discord themselves not be good enough). At first, this would require one to create a new CommandInformation implementation for the new service. 
+
 ![CommandInformation flow](https://i.imgur.com/XmsD1az.png)
+
+CommandInformation can also implement `FileTransferable` if it is capable of transferring files across its medium. 
+
+The actual Command structure starts with a call to `CommandRecognition` that is able to ascertain whether a command was actually called (by checking it with the specified Prefix for the chosen service). If a command was recognized, `CommandRecognition` will cut off any information before the prefix (including the prefix itself) and let `CommandHandler` execute the command.  
+`CommandHandler` in turn compares the command request with the known commands that are stored. These commands are initialized in `CommandHandler::initializeCommandMap()`. 
 
 ![Command Structure](https://i.imgur.com/riKrq2r.png)
 
