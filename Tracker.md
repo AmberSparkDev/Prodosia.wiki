@@ -18,6 +18,13 @@ See: <https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-fin
 - Escaping a user mention  
 See: [[Retrieve Discord ID with escaping]]  
 
-
+### Permissions
+It is possible to restrict the permissions of the Tracker to certain [[taglists|Taglist]]. If a Tracker is made admin, this will bypass all other permissions and will give the Tracker permission for all current and future [[taglists|Taglist]] in the application. If no permissions are selected, the Tracker will effectively not be able to use any [[taglists|Taglist]]. 
 
 ![Edit Tracker Window](https://i.imgur.com/lpyH8BO.png)
+
+## Notes
+
+### Tracker Sanitation
+If a Tracker changes its name on Imgur, the application will automatically update the name the next time it scans over it when trying to retrieve its comments.  
+This functionality is not required for Discord users, since it checks permissions based on the Discord ID (which doesn't change when a Tracker changes its name).
