@@ -1,13 +1,13 @@
 This page serves as a guide for a new user to start using the Prodosía application. It will go over the required steps to make the application functional. 
 
-## Where to download  
+# Where to download  
 
 Look through the releases for this project:  
 <https://github.com/RoseLaLuna/Prodosia/releases>  
 And preferably pick the latest release. From this release, download the `Prodosía.jar` file and put it in a folder on your computer. This application will create several separate documents that will be placed in the same folder. 
 
 
-## Setting up the Imgur API credentials  
+# Setting up the Imgur API credentials  
 Main article: [[Imgur API Credentials]]   
 
 In order for the application to function, it is *required* to setup Imgur credentials. The above main article explains in detail how these credentials can be obtained and inserted into the application. When the bot is first opened it will direct to the API keys.  
@@ -16,7 +16,7 @@ The keys for both the Imgur Api credentials and the Discord token are stored in 
 
 Be mindful of spreading the `keys.txt` file, regard it as if it were your password.   
 
-## Setting up the Discord token  
+# Setting up the Discord token  
 Main article: [[Discord token]]   
 
 It is optional, though highly recommended, to setup a discord bot account for the Prodosía application:  
@@ -24,12 +24,14 @@ It is optional, though highly recommended, to setup a discord bot account for th
 * Maintain automated archives for specified taglists. 
 * Significantly faster response times than through imgur comments. 
 
-## Logging in to imgur.com
+# Logging in to imgur.com
 After the application is opened and the Imgur API credentials have been set up, the application will request for a login. Any comments posted by the application will be posted through this account.  
 Another file in the application folder, `cookie.txt` pertains to a cookie that is stored after a user has logged in. While a cookie is still active and functional, the application can be restarted without having to login again.  
-Troubleshooting: Sometimes after an imgur update the old cookie credentials won't be valid anymore. If experiencing issues with the bot not functioning, first attempt to remove the cookie, restart the application and then log in again. This should solve most problems.   
 
-## Setting up the command prefix  
+### Troubleshooting 
+Sometimes after an imgur update the old cookie credentials won't be valid anymore. If experiencing issues with the bot not functioning, first attempt to remove the cookie, restart the application and then log in again. This should solve most problems.   
+
+# Setting up the command prefix  
 
 The command prefix is a small piece of text that indicates a command that will follow. It is possible to set up a custom prefix. 
 
@@ -41,7 +43,7 @@ By default, the prefix for Imgur is `@Tagaroo` and the prefix for Discord is the
 It is not required for the prefix to be a mention, any text will do. Keep in mind that if the prefix is too short or ambiguous (like `the` for example) it might trigger on comments that do not contain commands. 
 
 
-## What's next?
+# What's next?
 
 If you would like to know more about the components in the application and how they function, please refer to  
 [[Instructions]]  
