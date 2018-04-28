@@ -23,6 +23,8 @@ Any filters that should apply to this archive should be given, separated by spac
 ### Description
 A simple description that should remind you which channel / ratings / filters this archive is for. 
 
+***
+
 ![Edit Archive example](https://i.imgur.com/i7ROaml.png)
 
 # Notes
