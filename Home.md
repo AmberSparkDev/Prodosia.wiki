@@ -2,7 +2,7 @@
 
 A tagging bot made for https://imgur.com
 
-## Content
+# Content
 [[What is Prodosía?|About Prodosía]]  
 [[Getting Started]]  
 [[Instructions]]  
@@ -10,7 +10,7 @@ A tagging bot made for https://imgur.com
 [[Features]]  
 [[For developers]]  
 
-## Dependencies
+# Dependencies
 * <https://github.com/kskelm/baringo>  
 Imgur API wrapper
 * <https://github.com/DV8FromTheWorld/JDA>  
