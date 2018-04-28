@@ -1,4 +1,4 @@
-This page is aimed at providing information regarding the structure of the application for those that seek to better understand or edit it. 
+This page is aimed at providing information regarding the structure of the application for those that seek to better understand it. 
 
 # Issues
 Developer or non-developer, if you notice any kind of issue with the application, please be sure to open a ticket: [Issues](https://github.com/RoseLaLuna/Prodosia/issues)
