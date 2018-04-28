@@ -15,7 +15,7 @@ A user is a member of the application that is subscribed to one or more [[taglis
 ## Tracker
 Main article: [[Tracker]]  
 
-A tracker is a staff member of the application that has permissions to one or most [[taglists|Taglist]]. A tracker can have either Imgur or Discord credentials, or both. 
+A tracker is a staff member of the application that has permissions to one or more [[taglists|Taglist]]. A tracker can have either Imgur or Discord credentials, or both. 
 
 ## Archive  
 Main article: [[Archive]]  
