@@ -17,3 +17,5 @@ Imgur API wrapper
 Discord API wrapper
 * <https://github.com/Microsoft/oauth2-useragent>  
 OAuth2.0 client
+
+Please refer to `pom.xml` for a full overview of all dependencies
