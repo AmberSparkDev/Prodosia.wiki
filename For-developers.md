@@ -4,10 +4,10 @@ This page is aimed at providing information regarding the structure of the appli
 Developer or non-developer, if you notice any kind of issue with the application, please be sure to open a ticket: [Issues](https://github.com/RoseLaLuna/Prodosia/issues)
 
 # UI flowchart  
-![User Interface flowchart](https://i.imgur.com/GiP9lhL.png)
+![User Interface Flowchart](https://i.imgur.com/GiP9lhL.png)
 
 # SQLite Database  
-Main article: [[SQLite Database]]  
+![SQL Database Scheme](https://i.imgur.com/akMGa7n.png)
 
 # Imgur Comment Execution  
 
