@@ -33,7 +33,7 @@ Sometimes after an imgur update the old cookie credentials won't be valid anymor
 
 # Setting up the command prefix  
 
-The command prefix is a small piece of text that indicates a command that will follow. It is possible to set up a custom prefix. 
+The command prefix is a small piece of text which indicates that a command will follow. It is possible to set up a custom prefix. 
 
 In the application, go to 
 > Status -> Prefix
