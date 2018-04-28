@@ -1,7 +1,7 @@
 < [[Back to "Instructions"|Instructions]]
 ***
 
-Retrieving a Discord ID this way does not require "Developer Mode"
+Retrieving a Discord ID this way does not require "Developer Mode". For an alternative way that requires "Developer Mode", please see [this article](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-).
 
 ## Retrieving a Discord User
 
