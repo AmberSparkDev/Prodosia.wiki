@@ -9,6 +9,12 @@ If you notice any kind of issue with the application, please be sure to open a t
 # SQLite Database  
 ![SQL Database Scheme](https://i.imgur.com/akMGa7n.png)
 
+When releasing a new version with an updated database:
+1. Increment `SqlDatabase::DatabaseVersion`
+2. Implement `SqlDatabase::updateDatabase`, updating it depending on former version
+
+This way, any new releases will be able to update the old database files and users will not experience any inconvenience in switching to a new release. 
+
 # Imgur Comment Execution  
 The Imgur API limits the posting of comments to 6 per minute at most. Since this limit should be used as efficiently as possible, there is one single class that handles posting comments. There are 3 different kinds of comment-requests.
 - Feedback Request  
