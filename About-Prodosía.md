@@ -19,7 +19,7 @@ Especially regarding `rules -> No spam or prohibited behavior.`
 \- Doing anything that interferes with normal use of Imgur  
 \- Repeatedly creating multiple accounts to evade punishment or avoid restrictions  
 
-Participation in [[taglists|Taglist]] for users should be entirely voluntarily. Abuse of this application **will** result in moderator action from Imgur. Usage of the bot should be transparent. 
+Participation in [[taglists|Taglist]] for users should be entirely voluntarily. Abuse of this application **will** result in moderator action from Imgur. Usage of the bot should be transparent. The application should only be used to notify people to content and not for vote manipulation. 
 
 Want to get started using Prodosía?  
 [[Getting Started]]
