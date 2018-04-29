@@ -12,14 +12,14 @@ Before using this application, please ensure that you are aware of
 
 Especially regarding `rules -> No spam or prohibited behavior.`
 > we do not welcome:  
-Spam (clickbait, affiliate linking, rapid-fire posting, unapproved commercial advertising for dubious products and services)
-Entertainment spoilers for the purpose of trolling
-Scripts or bots that act maliciously or non-transparently
-Engaging in vote manipulation (using multiple accounts, voting services, or any other software to increase or decrease vote scores)
-Doing anything that interferes with normal use of Imgur
-Repeatedly creating multiple accounts to evade punishment or avoid restrictions
+- Spam (clickbait, affiliate linking, rapid-fire posting, unapproved commercial advertising for dubious products and services)  
+- Entertainment spoilers for the purpose of trolling  
+- Scripts or bots that act maliciously or non-transparently  
+- Engaging in vote manipulation (using multiple accounts, voting services, or any other software to increase or decrease vote scores)  
+- Doing anything that interferes with normal use of Imgur  
+- Repeatedly creating multiple accounts to evade punishment or avoid restrictions  
 
-Participation in [[taglists|Taglist]] for users should be entirely voluntarily. Abuse of this application **will** result in moderator action from Imgur. 
+Participation in [[taglists|Taglist]] for users should be entirely voluntarily. Abuse of this application **will** result in moderator action from Imgur. Usage of the bot should be transparent. 
 
 Want to get started using Prodosía?  
 [[Getting Started]]
