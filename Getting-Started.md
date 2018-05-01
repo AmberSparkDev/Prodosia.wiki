@@ -42,6 +42,9 @@ By default, the prefix for Imgur is `@Tagaroo` and the prefix for Discord is the
 
 It is not required for the prefix to be a mention, any text will do. Keep in mind that if the prefix is too short or ambiguous (like `the` for example) it might trigger on comments that do not contain commands. 
 
+### Notes
+It is possible to make a prefix case-insensitive by surrounding it with `(?i)` at the start and `(?-i)` at the end. 
+
 
 # What's next?
 
