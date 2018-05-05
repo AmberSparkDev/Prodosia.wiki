@@ -21,6 +21,8 @@ Especially regarding `rules -> No spam or prohibited behavior.`
 
 Participation in [[taglists|Taglist]] for users should be entirely voluntarily. Abuse of this application **will** result in moderator action from Imgur. Usage of the bot should be transparent. The application should only be used to notify people to content and not for vote manipulation. 
 
+It is recommended to get in touch with Imgur staff before starting to use the software, to ensure that your intentions are transparent and any spam-reports can be more easily taken care of. 
+
 Want to get started using Prodosía?  
 [[Getting Started]]
 
