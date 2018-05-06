@@ -40,8 +40,8 @@ Using the following url:
 Replace `CLIENT_ID_GOES_HERE` with the **Client ID** (not token) of the bot. The Client ID can be found at the very top of the bot overview page, under the tab "App Details".
 ![Web link example](https://i.imgur.com/780M2bq.png)   
 
-Open above modified url in a web browser. The bot should prompt which server to add the bot to.  
-If the bot needs to be added by someone else, enable the `Public Bot` checkbox under the "Bot" tab. 
+Open above modified url in a web browser. The browser should prompt which server to add the bot to.  
+If the bot needs to be added by someone else (e.g. because you are lacking admin credentials), enable the `Public Bot` checkbox under the "Bot" tab and provide them with above modified link. 
 
 
 ### Optional:  
