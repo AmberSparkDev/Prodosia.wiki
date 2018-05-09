@@ -1,10 +1,10 @@
-This page serves as a guide for a new user to start using the Prodosía application. It will go over the required steps to make the application functional. 
+This page serves as a guide for a new user to start using the Prodosia application. It will go over the required steps to make the application functional. 
 
 # Where to download  
 
 Look through the releases for this project:  
 <https://github.com/RoseLaLuna/Prodosia/releases>  
-And preferably pick the latest release. From this release, download the `Prodosía.jar` file and put it in a folder on your computer. This application will create several separate documents that will be placed in the same folder. 
+And preferably pick the latest release. From this release, download the `Prodosia.jar` file and put it in a folder on your computer. This application will create several separate documents that will be placed in the same folder. 
 
 
 # Setting up the Imgur API credentials  
@@ -19,7 +19,7 @@ Be mindful of spreading the `keys.txt` file, regard it as if it were your passwo
 # Setting up the Discord token  
 Main article: [[Discord token]]   
 
-It is optional, though highly recommended, to setup a discord bot account for the Prodosía application:  
+It is optional, though highly recommended, to setup a discord bot account for the Prodosia application:  
 * Keep subscriptions and unsubscriptions in a central place. 
 * Maintain automated archives for specified taglists. 
 * Significantly faster response times than through imgur comments. 
