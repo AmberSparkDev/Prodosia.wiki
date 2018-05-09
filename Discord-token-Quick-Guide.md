@@ -5,7 +5,7 @@
 2. Create "New App" 
 3. Create a Bot User.
 4. `click to reveal` the bot **token** and store it somewhere.  
-  This token will have to be inserted in the Prodosía application. 
+  This token will have to be inserted in the Prodosia application. 
 5. For the following url:  
 > `https://discordapp.com/oauth2/authorize?client_id=CLIENT_ID_GOES_HERE&scope=bot&permissions=101376`   
 
