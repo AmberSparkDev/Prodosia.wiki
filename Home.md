@@ -1,9 +1,9 @@
-# Prodosía
+# Prodosia
 
 A tagging bot made for https://imgur.com
 
 # Content
-[[What is Prodosía?|About Prodosía]]  
+[[What is Prodosia?|About Prodosia]]  
 [[Getting Started]]  
 [[Instructions]]  
 [[Commands and Syntax]]  
