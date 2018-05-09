@@ -1,8 +1,8 @@
-Prodosía is a project created specifically for https://imgur.com  
+Prodosia is a project created specifically for https://imgur.com  
 
 The application allows for maintaining [[taglists|Taglist]] pertaining to a specific topic or other commonality. It eliminates the need to manually keep track of users or having to post comments to mention these users. [[Imgur users|User]] can be subscribed to these taglists, making them part of the list that will get tagged to content. 
 
-One of the features of the application is to issue [[commands|Commands and Syntax]] in order to communicate with Prodosía. This can be done either through Imgur or Discord and requires the owner of the application to setup [[trackers|Tracker]].  
+One of the features of the application is to issue [[commands|Commands and Syntax]] in order to communicate with Prodosia. This can be done either through Imgur or Discord and requires the owner of the application to setup [[trackers|Tracker]].  
 
 The application will not automatically subscribe or unsubscribe people, nor does it allow for tag automation. Managing the [[taglists|Taglist]] remains the task and responsibility of the [[trackers|Tracker]] or application owner. 
 
@@ -23,7 +23,7 @@ Participation in [[taglists|Taglist]] for users should be entirely voluntarily. 
 
 It is recommended to get in touch with Imgur staff before starting to use the software, to ensure that your intentions are transparent and any spam-reports can be more easily taken care of. 
 
-Want to get started using Prodosía?  
+Want to get started using Prodosia?  
 [[Getting Started]]
 
 If interested in expanding the application with specific functionality, please refer to [[for developers|For developers]] before starting. 
