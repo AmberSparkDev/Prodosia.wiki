@@ -5,7 +5,7 @@ Want a quick guide?
 ***
 
 
-This is a guide to create the Imgur API credentials necessary for Prodosía to function.  
+This is a guide to create the Imgur API credentials necessary for Prodosia to function.  
 
 <https://api.imgur.com/oauth2/addclient>
 
@@ -36,7 +36,7 @@ After submitting, the webpage will redirect to a page with the
 Note these down somewhere, you will to put them in the application. 
 ![Client Id and Client Secret page](https://i.imgur.com/as6zlJ3.png)  
 
-Both of these, along with an optional callback (if it was chosen) must be inserted in the Prodosía application. Ensure that they are copied precise and exact. 
+Both of these, along with an optional callback (if it was chosen) must be inserted in the Prodosia application. Ensure that they are copied precise and exact. 
 ![API keys window](https://i.imgur.com/rD1J9XG.png)
 
 ***
