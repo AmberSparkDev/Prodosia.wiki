@@ -1,4 +1,4 @@
-This page serves to inform about the functionality of the Prodosía application and give a clear understanding of how it works. 
+This page serves to inform about the functionality of the Prodosia application and give a clear understanding of how it works. 
 
 # Taglists
 Main article: [[Taglist]]
@@ -20,7 +20,7 @@ A tracker is a staff member of the application that has permissions to one or mo
 # Archive  
 Main article: [[Archive]]  
 
-Archiving requires the Prodosía application to be setup to use a discord bot. It allows for taglists, optionally with a specified rating or filters, to automatically be posted to the corresponding archive channels. 
+Archiving requires the Prodosia application to be setup to use a discord bot. It allows for taglists, optionally with a specified rating or filters, to automatically be posted to the corresponding archive channels. 
 
 
 # Commands 
