@@ -3,7 +3,7 @@ This page serves as a guide for a new user to start using the Prodosia applicati
 # Where to download  
 
 Look through the releases for this project:  
-<https://github.com/RoseLaLuna/Prodosia/releases>  
+<https://github.com/RoseLaLuna/Prodosia/releases/latest>  
 And pick the latest release. From this release, download `Prodosia.vx.x.x.zip` (where `vx.x.x` stands for the version number) and put it in a folder on your computer. This application will create several separate documents that will be placed in the same folder.  
 
 If updating the application from an old version, only the `Prodosia.jar` file needs to be replaced.
