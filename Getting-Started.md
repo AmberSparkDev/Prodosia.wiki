@@ -8,6 +8,8 @@ And pick the latest release. From this release, download `Prodosia.v.x.x.x.zip` 
 
 If updating the application from an old version, only the `Prodosia.jar` file needs to be replaced.
 
+### Troubleshooting
+If issues are encountered while trying to open the application, ensure you have [Java JRE 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) installed on your computer. 
 
 # Setting up the Imgur API credentials  
 Main article: [[Imgur API Credentials]]   
@@ -16,7 +18,7 @@ In order for the application to function, it is *required* to setup Imgur creden
 
 The keys for both the Imgur Api credentials and the Discord token are stored in a file named `keys.txt` which can be found in the same folder as the application executable. Should it be necessary to look them up or replace them, it can be done outside of the application as well by opening it with a text editor. For these changes to apply, the application needs to be restarted. For any change to the Imgur credentials it is also necessary to delete the `cookie.txt` file. If `keys.txt` is deleted, the Api credentials will have to be given again. 
 
-Be mindful of spreading the `keys.txt` file, regard it as if it were your password.   
+Be mindful of spreading the `keys.txt` file, regard it as if it were your password.  
 
 # Setting up the Discord token  
 Main article: [[Discord token]]   
