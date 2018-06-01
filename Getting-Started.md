@@ -61,4 +61,7 @@ If you already know the components of the system, you will likely want to know m
 If you would like to know more about the features of the application and their intentions, please refer to  
 [[Features]]
 
+Find any bugs? Please consider making an account and starting an issue so it can be resolved.  
+[New Issue](https://github.com/RoseLaLuna/Prodosia/issues/new/choose)
+
 
