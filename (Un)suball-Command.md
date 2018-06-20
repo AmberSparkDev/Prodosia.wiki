@@ -44,4 +44,4 @@ We use:
 - `@Prefix unsuball`  
   Unsubscribe all users that replied to the same comment as we replied to. 
 - `@Prefix suball "\."`  
-  Subscribe all users that replied to the same comment as we replied to if their comment contains a `.`. 
+  Subscribe all users that replied to the same comment as we replied to if their comment contains at least one dot (`.`). 
