@@ -1,6 +1,6 @@
 The `suball` and `unsuball` commands will (un)subscribe a collection of users from/to a specified taglist. 
 
-## Requirements for these commands
+# Requirements for these commands
 There are a number of requirements for these commands:
  - It is required that these commands are posted as an Imgur comment. This will not work through Discord. 
  - It is required that the post these commands are used on were previously used to tag a post. It does not matter where precisely the `tag` command was issued, so long as it is among the comments of the post and hasn't been deleted yet. 
@@ -21,7 +21,7 @@ The `(un)suball` command will (un)subscribe all Imgur users that replied **to th
 
 It is possible through arguments to limit the (un)subscription of users to a specific syntax. This requires anyone that comments to the parent comment to adhere to a specified syntax.  
 
-## Arguments
+# Arguments
 - **Pattern** (Optional)  
   It is possible to request that the Imgur users that respond adhere to a specific syntax. This pattern must be between `""` quotation marks.   
   Several examples:
@@ -34,7 +34,7 @@ It is possible through arguments to limit the (un)subscription of users to a spe
    - `"\<?[Uu]nsubscribe\>?"`  
      Unsubscribe a user if their comment contains `<Unsubscribe>` or `Unsubscribe` (with / without capital `U`)
 
-## Syntax example
+# Syntax example
 We use:  
 `@Prefix`: is assumed to be the command prefix  
 `"\."`: is our pattern
@@ -45,3 +45,10 @@ We use:
   Unsubscribe all users that replied to the same comment as we replied to. 
 - `@Prefix suball "\."`  
   Subscribe all users that replied to the same comment as we replied to if their comment contains at least one dot (`.`). 
+
+# Notes
+
+### Regular Expression
+
+The argument for the (un)suball command relies on the (Java Pattern class)[https://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html]. 
+
