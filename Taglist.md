@@ -37,3 +37,7 @@ For example, a tag command without `s` / `q` / `e` will **ignore** any taglists 
 ### Changing ratings
 
 If a taglist without ratings is changed to one with, it will default to using `s`, `q`, `e` for all subscriptions tied to that taglist. 
+
+### Taglist abbreviation
+
+The taglist abbreviation is case-insensitive. This means that if another taglist is created with the same name, it will replace the existing taglist while retaining its subscriptions. Case-sensitivity cannot be used to separate abbreviations. 
