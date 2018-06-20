@@ -45,9 +45,7 @@ For example:
 
 ## Arguments
 
-Anything after the command will be arguments for said command. If you are unsure how to use a command, please look at its wiki page or use the command:  
-`[prefix] help [command]`  
-Where `[prefix]` is the user-set prefix and `[command]` is the command that you wish to know how to use.
+Anything after the command will be arguments for said command. If you are unsure how to use a command, please look at its respective wiki page.
 
 
 
