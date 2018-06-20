@@ -30,7 +30,7 @@ For example, if a user has the term `weather` as a filter, any tag commands that
 
 There are 2 limitations to filters:
 - Cannot be `s`, `q` or `e` (since these are already used for ratings)  
-- Cannot be the same as a [[Taglist]] abbreviation (since it will prioritize taglists over filters)
+- Cannot be the same as a [[Taglist]] abbreviation (since it will prioritize taglists over filters). Any new taglist-abbreviations that overlap with existing filters will invalidate (but not remove) said filters. 
 
 ### User Sanitation
 
