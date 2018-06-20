@@ -50,5 +50,5 @@ We use:
 
 ### Regular Expression
 
-The argument for the (un)suball command relies on the (Java Pattern class)[https://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html]. 
+The argument for the (un)suball command relies on the [Java Pattern class](https://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html). 
 
