@@ -7,6 +7,7 @@ Whereas the original Prodosia runs in Java, the client application will run in .
 The duration of the project is difficult to oversee at current, since I will only be able to work on it outside of my working hours. At first I would be bringing out an application with comparable functionality to Prodosia right now. Though in the future, it is possible it would be extended to include other functionality such as 
 - Allowing users to sign up / sign off for taglists themselves
 - Allowing users to review their taglist status
+- Post queueing with adjustable timers (per request of LaughingSouls)
 
 If you are interested in a new application, please be sure to fill in the poll.
 https://www.strawpoll.me/18375324
