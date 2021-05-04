@@ -2,11 +2,6 @@
 
 A tagging bot made for https://imgur.com
 
-# FifthPrime  
-Prodosia version 2 is a work in progress  
-https://github.com/RoseLaLuna/FifthPrime
-
-
 # Content
 [[What is Prodosia?|About Prodosia]]  
 [[Getting Started]]  
